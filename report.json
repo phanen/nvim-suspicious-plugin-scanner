@@ -1,9 +1,22 @@
 {
-  "scanned_at": "2026-12-01T18:16:58+00:00",
+  "scanned_at": "2026-12-02T23:32:06+00:00",
   "database_url": "https://github.com/alex-popov-tech/store.nvim.crawler/releases/latest/download/db_minified.json",
-  "github_plugins_scanned": 7115,
+  "github_plugins_scanned": 7123,
   "suspicious_plugins": 0,
-  "readme_fetch_errors": 0,
+  "readme_fetch_errors": 2,
   "findings": [],
-  "errors": []
+  "errors": [
+    {
+      "plugin": "chrsm/impulse.nvim",
+      "plugin_url": "https://github.com/chrsm/impulse.nvim",
+      "readme_url": "https://raw.githubusercontent.com/chrsm/impulse.nvim/master/README.md",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "plugin": "chrsm/paramount-ng.nvim",
+      "plugin_url": "https://github.com/chrsm/paramount-ng.nvim",
+      "readme_url": "https://raw.githubusercontent.com/chrsm/paramount-ng.nvim/master/README.md",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
 }
