@@ -1,7 +1,7 @@
 {
-  "scanned_at": "2026-12-04T02:40:22+00:00",
+  "scanned_at": "2026-12-05T09:56:54+00:00",
   "database_url": "https://github.com/alex-popov-tech/store.nvim.crawler/releases/latest/download/db_minified.json",
-  "github_plugins_scanned": 7124,
+  "github_plugins_scanned": 7136,
   "suspicious_plugins": 0,
   "readme_fetch_errors": 0,
   "findings": [],
