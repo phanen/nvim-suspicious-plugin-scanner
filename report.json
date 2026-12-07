@@ -1,9 +1,16 @@
 {
-  "scanned_at": "2026-12-06T09:38:35+00:00",
+  "scanned_at": "2026-12-07T10:43:10+00:00",
   "database_url": "https://github.com/alex-popov-tech/store.nvim.crawler/releases/latest/download/db_minified.json",
-  "github_plugins_scanned": 7139,
+  "github_plugins_scanned": 7152,
   "suspicious_plugins": 0,
-  "readme_fetch_errors": 0,
+  "readme_fetch_errors": 1,
   "findings": [],
-  "errors": []
+  "errors": [
+    {
+      "plugin": "cmduyeen/serein-neovim",
+      "plugin_url": "https://github.com/cmduyeen/serein-neovim",
+      "readme_url": "https://raw.githubusercontent.com/cmduyeen/serein-neovim/main/README.md",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
 }
