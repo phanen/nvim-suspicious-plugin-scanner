@@ -4,12 +4,14 @@ Scans the `store.nvim` plugin database and flags suspicious plugins.
 
 - Raw JSON report: [report.json](https://raw.githubusercontent.com/phanen/nvim-suspicious-plugin-scanner/master/report.json)
 
-- Last updated: `2026-12-29T08:56:21+00:00`
+- Last updated: `2026-12-30T08:48:12+00:00`
 - Database: [https://github.com/alex-popov-tech/store.nvim.crawler/releases/latest/download/db_minified.json](https://github.com/alex-popov-tech/store.nvim.crawler/releases/latest/download/db_minified.json)
-- GitHub plugins scanned: `7316`
-- Suspicious plugins: `0`
+- GitHub plugins scanned: `7322`
+- Suspicious plugins: `1`
 - README fetch errors: `0`
 
 ## Suspicious Plugins
 
-No suspicious `.zip` links found.
+| Plugin | README | ZIP | Signal |
+| --- | --- | --- | --- |
+| [ikelaiah/nebula-drift](https://github.com/ikelaiah/nebula-drift) | [raw](https://raw.githubusercontent.com/ikelaiah/nebula-drift/main/README.md) | [zip](https://github.com/ikelaiah/nebula-drift/releases/download/v2.3.0/nebula-drift-editors-v2.3.0.zip) | `versioned zip` |
