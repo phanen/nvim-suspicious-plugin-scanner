@@ -1,7 +1,7 @@
 {
-  "scanned_at": "2026-12-30T08:48:12+00:00",
+  "scanned_at": "2026-12-31T08:46:11+00:00",
   "database_url": "https://github.com/alex-popov-tech/store.nvim.crawler/releases/latest/download/db_minified.json",
-  "github_plugins_scanned": 7322,
+  "github_plugins_scanned": 7330,
   "suspicious_plugins": 1,
   "readme_fetch_errors": 0,
   "findings": [
@@ -11,7 +11,7 @@
       "readme_url": "https://raw.githubusercontent.com/ikelaiah/nebula-drift/main/README.md",
       "signal": "versioned zip",
       "zip_links": [
-        "https://github.com/ikelaiah/nebula-drift/releases/download/v2.3.0/nebula-drift-editors-v2.3.0.zip"
+        "https://github.com/ikelaiah/nebula-drift/releases/download/v2.4.0/nebula-drift-editors-v2.4.0.zip"
       ]
     }
   ],
